@@ -4,7 +4,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Términos y Condiciones – Iglesia Elim Jesucristo Te Ama</title>
-
+    <!-- Evita el parpadeo de modo oscuro si el usuario eligió modo claro -->
+    <script>
+      (function () {
+        try {
+          if (localStorage.getItem("elim_tema_preferido") === "light") {
+            document.documentElement.setAttribute("data-theme", "light");
+          }
+        } catch (e) {}
+      })();
+    </script>
     <!-- Hoja de estilos del sitio (incluye el diseño de páginas legales) -->
     <link rel="stylesheet" href="styles.css" />
   </head>
