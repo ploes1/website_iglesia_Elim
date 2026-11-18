@@ -192,6 +192,11 @@ const alabanzas = [
     url: "https://www.youtube.com/watch?v=MMGUo2xmmEY",
   },
   {
+    titulo: "Un Día A La Vez",
+    artista: "Cruz y Blues Worship (Versión)",
+    url: "https://www.youtube.com/watch?v=UlXvH-SNkBU",
+  },
+  {
     titulo: "Quiero Darte Adoración",
     artista: "Joel Ruano",
     url: "https://www.youtube.com/watch?v=BQc4xgBwHPg",
