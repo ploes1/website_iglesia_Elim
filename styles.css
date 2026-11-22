@@ -1,3 +1,5 @@
+/* --- Tipografías Oficiales: Outfit (Títulos), Inter (Lectura), Lora (Citas Bíblicas) --- */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,600;1,400;1,600&family=Outfit:wght@500;600;700;800&display=swap");
 :root {
   /* Paleta Celestial & Modo Oscuro (Afinada para mayor armonía y elegancia) */
   --bg-main: #0a0f1d;
@@ -15,6 +17,10 @@
   --card-bg: rgba(15, 23, 42, 0.7);
   --border-glass: rgba(255, 255, 255, 0.12);
   --radius-pill: 50px;
+  /* Tipografías del Sistema */
+  --fuente-titulos: "Outfit", system-ui, -apple-system, sans-serif;
+  --fuente-principal: "Inter", system-ui, -apple-system, sans-serif;
+  --fuente-biblica: "Lora", Georgia, "Times New Roman", serif;
 }
 html {
   scroll-behavior: smooth;
@@ -30,9 +36,20 @@ html {
 body.cuerpo {
   background-color: #0a0f1d;
   color: #f8fafc;
-  font-family: system-ui, sans-serif;
+  font-family: var(--fuente-principal);
   text-align: center;
   padding: 0 0px 40px 0px;
+}
+/* Títulos con personalidad elegante y moderna */
+h1,
+h2,
+h3,
+h4,
+.titulo,
+.shiny-text,
+.banner-title {
+  font-family: var(--fuente-titulos);
+  letter-spacing: -0.015em;
 }
 /* ============================================================
    PALETA DE FONDO CLARO (MODO ALABASTRO & LUZ MATUTINA)
@@ -1489,6 +1506,9 @@ a.button {
 }
 
 .versiculo-box {
+  font-family: var(--fuente-biblica);
+  font-size: 1.05rem;
+  line-height: 1.7;
   background: rgba(15, 23, 42, 0.85) !important;
   border: 1px solid rgba(255, 255, 255, 0.08) !important;
   border-left: 4px solid var(--gold-accent) !important;
