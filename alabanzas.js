@@ -242,6 +242,11 @@ const alabanzas = [
     url: "https://www.youtube.com/watch?v=J1XnzpLqbG8",
   },
   {
+    titulo: "Inúndame Señor con Tu Espíritu",
+    artista: "Gladys Garcete",
+    url: "https://www.youtube.com/watch?v=kdWFaxJFiCI",
+  },
+  {
     titulo: "Libre",
     artista: "Juan Carlos Alvarado",
     url: "https://www.youtube.com/watch?v=vqUwfgDyV6w",
