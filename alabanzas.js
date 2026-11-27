@@ -192,6 +192,11 @@ const alabanzas = [
     url: "https://www.youtube.com/watch?v=MMGUo2xmmEY",
   },
   {
+    titulo: "Vamos Orando",
+    artista: "Marcos Witt",
+    url: "https://www.youtube.com/watch?v=bTOcAqShJhU",
+  },
+  {
     titulo: "Un Día A La Vez",
     artista: "Cruz y Blues Worship (Versión)",
     url: "https://www.youtube.com/watch?v=UlXvH-SNkBU",
