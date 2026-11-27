@@ -257,6 +257,11 @@ const alabanzas = [
     url: "https://www.youtube.com/watch?v=vqUwfgDyV6w",
   },
   {
+    titulo: "Salmo 34",
+    artista: "Katherine Cordero",
+    url: "https://www.youtube.com/watch?v=QI0kqz_9pzE",
+  },
+  {
     titulo: "Muévete En Mí (Versión)",
     artista: "Medley Propósito ft. Bryan Matos y April Grace Jaspe",
     url: "https://www.youtube.com/watch?v=bgJmmo1uV-I",
