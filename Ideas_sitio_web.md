@@ -6,3 +6,5 @@
 * Imágenes originales para varias secciones de diferentes páginas.
 * Sección de referencias bíblicas para los paneles de "Más información". Ejemplo: Santa Cena → Base bíblica: Lucas 22:19 y 1 Corintios 11:26.
 * Añadir información básica sobre cosas como el tipo de vestimenta esperada y la explicación de la separación entre hombres y mujeres, junto con la base bíblica para estos casos.
+* Cambiar el nombre de las URL
+  
